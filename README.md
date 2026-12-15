@@ -1,6 +1,6 @@
 
 <h1 align="center"><b>Hi, I`m Mateo D'ambrosio </b><img src="https://giphy.com/embed/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/></h1>
-<h2>Desarrolador De Applicaciones web en c# y blezor</h2>
+<p>Desarrolador De Applicaciones web en c# y blezor</p>
 
 <h2>About Me</h2>
 I am an entry-level developer, eager to start my professional career in the tech industry. I am highly motivated to learn, strengthen my skills, and put my knowledge into practice. I also enjoy working as part of a team and collaborating with others.
