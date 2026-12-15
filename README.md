@@ -17,7 +17,7 @@
   <li>Lenguages:</li>
  <h3><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" /></h3>
   <li>Front end Development:</li>
-<h3><img scr: https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white/> </h3>
+<h3><img scr="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/> </h3>
  <li>Software and Tools </li>
 </uL>
 
