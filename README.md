@@ -27,6 +27,12 @@
   <img src="https://img.shields.io/badge/SQL_Server_Management_Studio-CC2927?style=for-the-badge" alt="SQL Server Management Studio" />
   </p>
 
+<li>DataBase</li>
+<p>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+ 
+</p>
 </uL>
 
 <h3 align="Center"><b>Contacto </b></h3>
