@@ -22,6 +22,10 @@
 <h3><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></h3>
 
  <li>Software and Tools </li>
+ <p> <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge" alt="Visual Studio" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="Visual Studio Code" />
+  </p>
+
 </uL>
 
 <h3 align="Center"><b>Contacto </b></h3>
