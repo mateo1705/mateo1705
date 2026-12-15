@@ -19,7 +19,7 @@
   <li>Front end Development:</li>
 <h3><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> </h3>
 <h3><img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS"/></h3> 
-
+<h3><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></h3>
 
  <li>Software and Tools </li>
 </uL>
