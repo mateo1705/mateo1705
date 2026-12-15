@@ -15,6 +15,7 @@
 <h2>Skills</h2>
 <uL>
   <li>Lenguages:</li>
+ <h3><img src="https://img.shields.io/badge/CSS%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/></h3>
   <li>Front end Development:</li>
   <li>Software and Tools </li>
 </uL>
