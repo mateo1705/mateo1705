@@ -2,6 +2,7 @@
 <h1 align="center"><b>Hi, I`m Mateo D'ambrosio </b><img src="https://giphy.com/embed/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/></h1>
 <h2>Desarrolador De Applicaciones web en c# y blezor</h2>
 <img src="https://giphy.com/embed/zOvBKUUEERdNm" width="480" height="269" style="" frameBorder="0" />
+<div style="width:100%;height:0;padding-bottom:56%;position:relative;"><iframe src="https://giphy.com/embed/zOvBKUUEERdNm" width="100%" height="100%" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div><p><a href="https://giphy.com/gifs/coding-zOvBKUUEERdNm">via GIPHY</a></p>
 
 <h2>About Me</h2>
 I am an entry-level developer, eager to start my professional career in the tech industry. I am highly motivated to learn, strengthen my skills, and put my knowledge into practice. I also enjoy working as part of a team and collaborating with others.
