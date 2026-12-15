@@ -31,6 +31,6 @@ I am an entry-level developer, eager to start my professional career in the tech
 
 <h3 align="Center"><b>Contact </b></h3>
 <p align="center">
-  <a href="Mailto:mateod9543@gmail.com"><img src="https://img.shields.io/badge/Correo-512BD4?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" /></a>
+  <a href="Mailto:mateod9543@gmail.com"><img src="https://img.shields.io/badge/Correo-512BD4?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail" /></a>
   <a href="https://www.linkedin.com/in/mateo-d-%CC%81ambrosio-97bb13394/"><img src="https://img.shields.io/badge/LinkedIn-2F80ED?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
