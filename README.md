@@ -1,5 +1,5 @@
 
-<h1 align="center"><b>Hi, I`m Mateo D'ambrosio </b><img src="https://giphy.com/embed/hvRJCLFzcasrR4ia7z/giphy.gif" /></h1>
+<h1 align="center"><b>Hi, I`m Mateo D'ambrosio <img src="https://giphy.com/embed/hvRJCLFzcasrR4ia7z/giphy.gif" /></h1>
 <p align="center" >Desarrolador De Applicaciones web en c# y blezor</p>
 
 <h2>About Me</h2>
