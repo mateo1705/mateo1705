@@ -24,6 +24,7 @@
  <li>Software and Tools </li>
  <p> <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge" alt="Visual Studio" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/SQL_Server_Management_Studio-CC2927?style=for-the-badge" alt="SQL Server Management Studio" />
   </p>
 
 </uL>
